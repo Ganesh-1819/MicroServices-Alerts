@@ -1,0 +1,8 @@
+E:\Java_Projects\workspace\backend\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\service\EmailSenderService.java
+E:\Java_Projects\workspace\backend\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\controller\AlertsController.java
+E:\Java_Projects\workspace\backend\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\event\BookingAlertEvent.java
+E:\Java_Projects\workspace\backend\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\service\BookingAlertConsumer.java
+E:\Java_Projects\workspace\backend\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\AlertsServiceApplication.java
+E:\Java_Projects\workspace\backend\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\config\SecurityConfig.java
+E:\Java_Projects\workspace\backend\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\config\KafkaConsumerConfig.java
+E:\Java_Projects\workspace\backend\MIcroServices\Alerts\src\main\java\com\metaarch\alerts\dto\TestEmailRequest.java

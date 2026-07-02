@@ -1,0 +1,8 @@
+com\metaarch\alerts\service\BookingAlertConsumer.class
+com\metaarch\alerts\config\KafkaConsumerConfig.class
+com\metaarch\alerts\event\BookingAlertEvent.class
+com\metaarch\alerts\AlertsServiceApplication.class
+com\metaarch\alerts\config\SecurityConfig.class
+com\metaarch\alerts\dto\TestEmailRequest.class
+com\metaarch\alerts\service\EmailSenderService.class
+com\metaarch\alerts\controller\AlertsController.class
